@@ -1,2 +1,7 @@
-# volatility-targeting
-Volatility Targeting — Eleanor Ridge financial tool by Shimran Alam
+# Volatility Targeting
+
+Scale exposure to a vol target.
+
+Free quant tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
